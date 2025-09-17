@@ -1,639 +1,948 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> DevFolio
-</title>
-   <link rel="stylesheet" href="../css/bootstrap.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="icon" type="image/x-icon" href="../imgs/favicon.ico">
-<link rel="stylesheet" href="../css/bootstrap-icons.min.css">
-<link rel="stylesheet" href="../style.css/style.css">
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title> simone
+  </title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" type="image/x-icon" href="../imgs/favicon.ico">
+  <link rel="stylesheet" href="../css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../style.css/style.css">
 
 
-</head>
-<body>
+  </head>
+
+  <body>
   <!-- navbar -->
- <nav class="navbar navbar-expand-lg  navbar-dark bg-black py-2 " >
-  <div class="container  fw-bold  "> 
-    <a class="navbar-brand fs-3 " href="#">DevFolio</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse " id="navbarNavDropdown">
-      <ul class="navbar-nav ms-auto mx-3 gap-3 text fw-bold my-navbar ">
-        <li class="nav-item mx-2 "> 
-          <a class="nav-link active a" aria-current="page" href="#home">Home</a>
-        </li>
-        <li class="nav-item mx-2 ">
-          <a class="nav-link a" aria-current="page" href="#ABOUT ">ABOUT</a>
-        </li>
-        <li class="nav-item mx-2 ">
-          <a class="nav-link a" aria-current="page" href="#SERVICES">SERVICES</a>
-        </li>
-        <li class="nav-item mx-2 ">
-          <a class="nav-link a" aria-current="page" href="#WORK">WORK</a>
-        </li>
-        <li class="nav-item mx-2 ">
-          <a class="nav-link a " aria-current="page" href="#BLOG">BLOG</a>
-        </li>
-    
-              <li class="nav-item dropdown  mx-2 ">
-              <a class="nav-link dropdown-toggle show a " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true" >
-                DROP DOWN
-                <i class="fa-solid fa-caret-down"></i>
-              </a>
-              <ul class="dropdown-menu show " data-bs-popper="static">
-                <li><a class="dropdown-item" href="#"> Drop Down1</a></li>
-                <li><a class="dropdown-item" href="#">deep Drop Down</a></li>
-                <l><a class="dropdown-item" href="#" </a>Drop Down2</l>
-                <l><a class="dropdown-item" href="#" </a>Drop Down3</l>
-                <li><a class="dropdown-item" href="#"> Drop Down4</a></li>
-               
-              </ul>
-            </li>
-        </li>
 
-        <li class="nav-item mx-2 ">
-          <a class="nav-link a" href="#">CONTACT</a>
+  <nav class="navbar navbar-expand-lg ">
+    <div class="container-fluid ">
+      <a class="navbar- fs-2  text-white" href="#">
+        <img src="../img/logo-light.png" alt="logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item  ">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link bg-color" href="#">About</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link bg-color" href="#">What I Do</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link bg-color" href="#">Resume</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link bg-color" href="#">Protfolio</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link bg-color" href="#">Client</a>
+          </li>
+          <li class="nav-item ">
+            <a class="nav-link bg-color" href="#">Contact</a>
+          </li>
+        </ul>
+      <div class="icon-nav  bg-color">
+    <a href="https://x.com/" target="_blank" class="px-2"><i class="fa-brands fa-twitter"></i></a>
+    <a href="https://www.facebook.com/" target="_blank" class="px-2"><i class="fa-brands fa-facebook"></i></a>
+    <a href="https://dribbble.com/" target="_blank" class="px-2"><i class="bi bi-dribbble"></i></a>
+  </div>
+
+      </div>
+    </div>
+  </nav>
+  <!-- end navbar -->
+
+
+
+    <!-- start home -->
+<section class="home d-flex justify-content-center align-items-center text-center" id="home">
+  <div class="text-content">
+    <h2 class="text-white position-relative fw-600">Welcome</h2>
+
+    <h1 class=" mb-2 position-relative text-white fw-600 ">
+      I'm a <span id="typed-text"></span>
+    </h1>
+
+    <p class="position-relative  pt-3 fw-600 ">
+      based in Los Angeles, California.
+    </p>
+     <a href="#about" class="btn btn-primary mt-4 position-relative mb-2">Hire Me</a>
+  </div>
+   
+</section>
+  <!-- end home -->
+
+
+<!-- start about -->
+ <!-- header -->
+ <section class="about py-5" id="About">
+  <div class="container">
+    <div class="position-relative d-flex text-center justify-content-center mb-5"> 
+      <h2 class="   text-uppercase fw-600 semone-h2 ">
+        About Me
+
+      </h2>
+      <h3 class="position-absolute text-dark fw-600 align-self-center mb-0 about-h3 fs-1  ">
+        Know Me More
+              <span class="about-line border-bottom border-3 d-block mx-auto d-inline-block p-1 line-h  "></span>
+
+      </h3>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row gy-4">
+  <div class="col-lg-7 col-xl-8 text-center text-lg-start col-md-4">
+    <h2 class="mb-3 fs-3">
+      I'm  
+      <span class="email-color fs-3">Simone Olivia</span>
+      a Web Developer
+    </h2>
+    <p class="fw-600">
+      I help you build brand for your business at an affordable price. Thousands of clients have procured exceptional results while working with our dedicated team. when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+    </p>
+    <p>
+Delivering work within time and budget which meets client’s requirements is our moto. Lorem Ipsum has been the industry's standard dummy text ever when an unknown printer took a galley. Lorem Ipsum has been the industry's standard dummy text ever when an unknown printer took a galley.    </p>
+  </div>
+
+  <div class="col-lg-5 col-xl-4 col-md-4">
+    <div class="ps-lg-4">
+      <ul class="list-unstyled">
+        <li class="fw-600 mb-3">
+          <span class="text-black">Name:</span>
+          <span class="span-color">Simone Olivia</span>
+          <span class="border-bottom border-1 d-flex mx-auto m-2"></span>
+        </li>
+        <li class="fw-600 mb-3">
+          <span class="text-black">Email:</span>
+          <span class="email-color">chat@simone.com</span>
+          <span class="border-bottom border-1 d-flex mx-auto m-2"></span>
+        </li>
+        <li class="fw-600 mb-3">
+          <span class="text-black">Age:</span>
+          <span class="span-color">24</span>
+          <span class="border-bottom border-1 d-flex mx-auto m-2"></span>
+        </li>
+        <li class="fw-600 mb-3">
+          <span class="text-black">From:</span>
+          <span class="span-color">Los Angeles, California</span>
         </li>
       </ul>
+      <a href="#about" class="btn btn-primary mt-4 position-relative mb-2">Download Cv</a>
     </div>
   </div>
-</nav>
-<!-- navbar end -->
-
-<!-- header section -->
- <div class="header d-flex justify-content-center align-items-center flex-column text-center text-white" id="home">
-  <div class="containere  ">
-    <h1 class="fw-bold display-3">I am Morgan Freeman</h1>
-   <p class="fs-1 typing">designer</p>
-
+</div>
   </div>
- </div>
-  <!--end header section -->
 
 
-  <!-- about section -->
-  <section class="about my-5 " id="ABOUT">
-    <div class="container  "> 
-      <div class="row ">
-        
-          <div class="col-sm-12">
-            <div class="box">
-              <div class="row  ">
-                   <div class="col-md-6 col-lg-5  ">
-              
-                  <div class="img  d-flex  ">
-                    <img class="img-thumbnail rounded-4 mx-3 my-2"  src="../img/testimonial-2.jpg" alt="" class="img-fluid rounded-3">
-                      <div class="ah mx-5">
-                    <h4 class="text-about">Name : <span class="lead span-about">Morgan Freeman</span></h4>
-                    <h4 class="text-about">Profile : <span class="lead span-about">full stack developer</span></h4>
-                    <h4 class="text-about">Email : <span class="lead span-about">contact@example.com</span></h4>
-                    <h4 class="text-about">Phone : <span class="lead span-about">(617) 557-0089</span></h4>
-                  </div>
-                  
-              </div>
-              <div class="m-3 ">
-                <h4 class="text-about">SKILLS</h4>
-              </div>
-     <div>
-      <h5 class="lead m-3 span-about">HTML 85%</h5></h5>
-              <div class="progress col-12 border-5" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
-  <div class="progress-bar" style="width: 85%">85%</div>
-     </div>
-</div>
-     <div>
-      <h5 class=" lead  m-3 span-about">  css3 75%</h5></h5>
-              <div class="progress col-12 border-5" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
-  <div class="progress-bar" style="width: 25%">25%</div>
-     </div>
-</div>
-     <div>
-      <h5 class="lead m-3 span-about">PHP 50%</h5></h5>
-              <div class="progress col-12 border-5" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
-  <div class="progress-bar" style="width: 50%">50%</div>
-     </div>
-</div>
-     <div>
-      <h5 class="lead m-3 span-about">JAVASCRIPT 90%</h5></h5>
-              <div class="progress col-12 border-5" role="progressbar" aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
-  <div class="progress-bar" style="width: 90%">90%</div>
-     </div>
-</div>
-          
-              </div>
-
-
-    <div class="col-md-6 col-lg-7 pt-4 pt-md-0 px-5">
-           <div class="inner ">
-               <h3 class="py-4 line-style">About me</h3>
-              <p class="lead">Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Nulla porttitor accumsan tincidunt.</p>
-              <p class="lead">Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vivamus suscipit tortor eget felis porttitor volutpat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. porttitor at sem.</p>
-              <p class="lead">Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vivamus suscipit tortor eget felis porttitor volutpat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. porttitor at sem.</p>
-             
-           </div>
-
-          </div>
- 
-            </div>
-            
+<div class="container text-center mt-5 about  ">
+  <div class="row ">
+    <div class="col-md-3 col-6 color-ab border-end line-num ">
+      <h2 class="fw-bold num-siz ">10 +</h2>
+      <p>Years Experiance</p>
     </div>
-    
-    
-          </div>
-          
-      </div>
-         
-          
-          </section>
-   <!-- end about section -->
-
-
-<!-- start Services -->
-<div class="Services py-5 color-1" id="Services">
-  <div class="container  ">
-    
-    <div class="row">
-      <div class="col-sm-12 text-center mb-5">
-        <div class="inner">
-          <h3 class="title-a">Services</h3>
-          <p class="lead span-about">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
-          <div class="line"></div>
-        </div>
-      </div>
+    <div class="col-md-3 col-6 color-ab border-end  ">
+      <h2 class="fw-bold num-siz ">250 +</h2>
+      <p>Happy Clients</p>
     </div>
-
-    
-    <div class="row g-4">
-      <!-- Service 1 -->
-      <div class="col-md-6 col-lg-4">
-        <div class="box-ser text-center">
-          <div class="icon">
-            <i class="bi bi-briefcase"></i>
-          </div>
-          <h4 class="fw-bold">Web Design</h4>
-          <p class="lead span-about">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.Magni adipisci eaque autem fugiat!
-          </p>
-        </div>
-      </div>
-
-      <!-- Service 2 -->
-      <div class="col-md-6 col-lg-4">
-        <div class="box-ser text-center">
-          <div class="icon">
-            <i class="bi bi-card-checklist"></i>
-          </div>
-          <h4 class="fw-bold">Web Development</h4>
-          <p class="lead span-about">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.Magni adipisci eaque autem fugiat!
-          </p>
-        </div>
-      </div>
-
-      <!-- Service 3 -->
-      <div class="col-md-6 col-lg-4">
-        <div class="box-ser text-center">
-          <div class="icon">
-            <i class="bi bi-bar-chart"></i>
-          </div>
-          <h4 class="fw-bold">Photography</h4>
-          <p class="lead span-about">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.Magni adipisci eaque autem fugiat!
-          </p>
-        </div>
-      </div>
-
-      <!-- Service 4 -->
-      <div class="col-md-6 col-lg-4">
-        <div class="box-ser text-center">
-          <div class="icon">
-            <i class="bi bi-binoculars"></i>
-          </div>
-          <h4 class="fw-bold">Responsive Design</h4>
-          <p class="lead span-about">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.Magni adipisci eaque autem fugiat!
-          </p>
-        </div>
-      </div>
-
-      <!-- Service 5 -->
-      <div class="col-md-6 col-lg-4">
-        <div class="box-ser text-center">
-          <div class="icon">
-            <i class="bi bi-brightness-high"></i>
-          </div>
-          <h4 class="fw-bold">Graphic Design</h4>
-          <p class="lead span-about">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.Magni adipisci eaque autem fugiat!
-          </p>
-        </div>
-      </div>
-
-      <!-- Service 6 -->
-      <div class="col-md-6 col-lg-4">
-        <div class="box-ser text-center">
-          <div class="icon">
-            <i class="bi bi-calendar4-week"></i>
-          </div>
-          <h4 class="fw-bold">Marketing Services</h4>
-          <p class="lead span-about">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.Magni adipisci eaque autem fugiat!
-          </p>
-        </div>
-      </div>
+    <div class="col-md-3 col-6 color-ab border-end">
+      <h2 class="fw-bold num-siz ">650 +</h2>
+      <p>Projects Done</p>
+    </div>
+    <div class="col-md-3 col-6 color-ab p-0">
+      <h2 class="fw-bold num-siz ">200</h2>
+      <p>Get Awards</p>
     </div>
   </div>
 </div>
 
+  </div>
 
- <!-- end Services -->
+ </section>
+<!-- end about -->
 
- <!--section counter-section -->
-<div class="counter-section py-5">
-  <div class="overlay">
+
+ <!-- start services -->
+  <section class="serivces py-5 bg-light" id="services">
     <div class="container">
-      <div class="row text-center">
-        <!-- Box 1 -->
-        <div class="col-sm-6 col-lg-3 mb-4">
-          <div class="counter-box">
-            <i class="bi bi-check"></i>
-            <h4>450</h4>
-            <p>WORKS COMPLETED</p>
-          </div>
-        </div>
-        <!-- Box 2 -->
-        <div class="col-sm-6 col-lg-3 mb-4">
-          <div class="counter-box">
-            <i class="bi bi-journal-richtext"></i>
-            <h4>25</h4>
-            <p>YEARS OF EXPERIENCE</p>
-          </div>
-        </div>
-        <!-- Box 3 -->
-        <div class="col-sm-6 col-lg-3 mb-4">
-          <div class="counter-box">
-            <i class="bi bi-people"></i>
-            <h4>550</h4>
-            <p>TOTAL CLIENTS</p>
-          </div>
-        </div>
-        <!-- Box 4 -->
-        <div class="col-sm-6 col-lg-3 mb-4">
-          <div class="counter-box">
-            <i class="bi bi-award"></i>
-            <h4>48</h4>
-            <p>AWARD WON</p>
-          </div>
-        </div>
+      <div class="text-center d-flex justify-content-center align-items-center position-relative">
+         <h2 class="   text-uppercase fw-600 semone-h2 ">
+    SERVICES
+
+      </h2>
+      <h3 class="position-absolute text-dark fw-600 align-self-center mb-0 about-h3 fs-1  ">
+     What I Do
+              <span class="about-line border-bottom border-3 d-block mx-auto d-inline-block p-1 line-h  "></span>
+
+
+      </div>
+   <div class="row">
+  
+  <div class="col-md-6">
+    <div class="mb-5 d-flex align-items-start">
+      <div class="icon-ser me-3">
+        <i class="bi bi-palette-fill p-3 rounded bg-white fs-1"></i>
+      </div>
+      <div>
+        <h3 class="h5 fw-bold mb-2">Graphic Design</h3>
+        <p class="text-muted mb-0 pt-2">
+          Lisque persius interesset his et, in quot quidam persequeris vim,
+          ad mea essent possim iriure.
+        </p>
       </div>
     </div>
-  </div>
-</div>
- <!-- end section counter-section -->
 
- <!-- start Portfolio -->
-
- <div class="portfolio py-5" id="PORTFOLIO">
-<div class="container">
-  <div class="row">
-    <div class="col-ms-12">
-      <div class="inner">
-        <h2 class="text-center">My Portfolio</h2>
-        <p class="text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
-        <div class="line mx-auto mb-5"></div>
+    <div class="mb-5 d-flex align-items-start">
+      <div class="icon-ser me-3">
+        <i class="fas fa-pencil-ruler p-3 rounded bg-white fs-1"></i>
+      </div>
+      <div>
+        <h3 class="h5 fw-bold mb-2">UI/UX Design</h3>
+        <p class="text-muted mb-0 pt-2">
+          Lisque persius interesset his et, in quot quidam persequeris vim,
+          ad mea essent possim iriure.
+        </p>
       </div>
     </div>
-    <div class="row row-g-4">
-      
-        <div class="card-group">
-<div class="col-md-4">
-  <div class="card work-card">
-    <img src="../img/work-1.jpg" class="card-img-top img-fluid " alt="work-1">
-    <div class="card-body">
-      <h5 class="card-title w-title m-0 p-">Lorem ipsum dolor</h5>
-      
-      <div class="d-flex justify-content-between align-items-center">
-        <p class="card-text mb-0">
-  <small><span class="text-primary">Web Design</span> / 18 Sep. 2018</small>
-</p>
 
-        <i class="bi bi-plus-circle work-icon"></i>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="col-md-4">
-  <div class="card work-card">
-    <img src="../img/work-2.jpg" class="card-img-top img-fluid" alt="work-1">
-    <div class="card-body">
-      <h5 class="card-title w-title p-0 m-0">Lorem ipsum dolor</h5>
-      
-      <div class="d-flex justify-content-between align-items-center">
-        <p class="card-text mb-0">
-  <small><span class="text-primary">Web Design</span> / 18 Sep. 2018</small>
-</p>
-
-        <i class="bi bi-plus-circle work-icon"></i>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="col-md-4 ">
-  <div class="card work-card ">
-    <img src="../img/work-3.jpg" class="card-img-top img-fluid" alt="work-1">
-    <div class="card-body">
-      <h5 class="card-title w-title p-0 m-0">Lorem ipsum dolor</h5>
-      
-      <div class="d-flex justify-content-between align-items-center">
-       <p class="card-text mb-0">
-  <small><span class="text-primary">Web Design</span> / 18 Sep. 2018</small>
-</p>
-
-        <i class="bi bi-plus-circle work-icon"></i>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="col-md-4 ">
-  <div class="card work-card">
-    <img src="../img/work-4.jpg" class="card-img-top img-fluid" alt="work-1">
-    <div class="card-body">
-      <h5 class="card-title w-title p-0 m-0">Lorem ipsum dolor</h5>
-      
-      <div class="d-flex justify-content-between align-items-center">
-      <p class="card-text mb-0">
-  <small><span class="text-primary">Web Design</span> / 18 Sep. 2018</small>
-</p>
-
-        <i class="bi bi-plus-circle work-icon"></i>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="col-md-4">
-  <div class="card work-card">
-    <img src="../img/work-5.jpg" class="card-img-top img-fluid" alt="work-1">
-    <div class="card-body">
-      <h5 class="card-title w-title p-0 m-0">Lorem ipsum dolor</h5>
-      
-      <div class="d-flex justify-content-between align-items-center">
-        <p class="card-text mb-0">
-  <small><span class="text-primary">Web Design</span> / 18 Sep. 2018</small>
-</p>
-
-        <i class="bi bi-plus-circle work-icon"></i>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="col-md-4">
-  <div class="card work-card">
-    <img src="../img/work-6.jpg" class="card-img-top img-fluid" alt="work-1">
-    <div class="card-body">
-      <h5 class="card-title w-title p-0 m-0">Lorem ipsum dolor</h5>
-      
-      <div class="d-flex justify-content-between align-items-center">
-       <p class="card-text mb-0">
-  <small><span class="text-primary">Web Design</span> / 18 Sep. 2018</small>
-</p>
-
-        <i class="bi bi-plus-circle work-icon"></i>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-    </div>
-  </div>
-</div>
-
-
- </div>
-
-  <!-- end Portfolio -->
-
-<!-- start testimonials -->
-<section class="testimonials text-center">
-  <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
     
-    <!-- Indicators -->
-    <div class="carousel-indicators ">
-      <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"
-        aria-current="true" aria-label="Slide 1"></button>
-      <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"
-        aria-label="Slide 2"></button>
-    </div>
-
-    <!-- Slides -->
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <div class="overlay d-flex flex-column align-items-center justify-content-center">
-          <img src="../img/testimonial-2.jpg" class="testimonial-img" alt="testimonial-2">
-          <h5 class="fw-bold text-white mt-3 ">XAVI ALONSO</h5>
-          <p class="text-white mt-3 lead fs-5 ">
-                        Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Lorem ipsum dolor sit amet,
-                        consectetur adipiscing elit.
-                      </p>
-        </div>
+    <div class="mb-5 d-flex align-items-start">
+      <div class="icon-ser me-3">
+        <i class="fas fa-chart-area p-3 rounded bg-white fs-1"></i>
       </div>
-
-      <div class="carousel-item">
-        <div class="overlay d-flex flex-column align-items-center justify-content-center">
-          <img src="../img/testimonial-4.jpeg" class="testimonial-img" alt="testimonial-3">
-          <h5 class="fw-bold text-white mt-3 fs-3">MARIA SMITH</h5>
-          <p class="text-white w-75 mx-auto lead fs-5">Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
+      <div>
+        <h3 class="h5 fw-bold mb-2">Business Analysis</h3>
+        <p class="text-muted mb-0 pt-2">
+          Lisque persius interesset his et, in quot quidam persequeris vim,
+          ad mea essent possim iriure.
+        </p>
       </div>
     </div>
+
   </div>
-</section>
-
-
- <!-- end testimonials -->
-
-
-
-  <!-- start blog -->
-   <section class="blog py-5" id="BLOG">
-    <div class="container">
-       <div class="row">
-      <div class="col-sm-12 text-center mb-5">
-        <div class="inner">
-          <h3 class="title-a">BLOG </h3>
-          <p class="lead span-about">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
-          <div class="line"></div>
-
-    </div>
-   <div class="row row-cols-1 row-cols-md-3 g-4 py-5">
 
   
-  <div class="col">
-    <div class="card h-100">
-      <div class="position-relative">
-        <img src="../img/post-1.jpg" class="card-img-top" alt="post-1">
-        <div class="post-meta">
-          <span class="post-category">TRAVEL</span>
-        </div>
+  <div class="col-md-6">
+    
+    <div class="mb-5 d-flex align-items-start">
+      <div class="icon-ser me-3">
+        <i class="  fas fa-desktop p-3 rounded bg-white fs-1"></i>
       </div>
-      <div class="card-body">
-        <h5 class="card-title text-start">See more ideas about Travel</h5>
-        <p class="card-text lead fs-6 text-start span-about p-2">
-          Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.
+      <div>
+        <h3 class="h5 fw-bold mb-2">Web Design</h3>
+        <p class="text-muted mb-0 pt-2">
+          Lisque persius interesset his et, in quot quidam persequeris vim,
+          ad mea essent possim iriure.
         </p>
       </div>
-      <div class="card-footer d-flex justify-content-between align-items-center">
-        <div class="d-flex align-items-center">
-          <img src="../img/testimonial-2.jpg" class="img-fluid rounded-circle me-2 iim" alt="man">
-          <small class="text-body-secondary">Morgan Freeman</small>
-        </div>
-        <div class="d-flex align-items-center">
-          <i class="bi bi-clock me-1 text-primary"></i>
-          <small class="text-body-secondary me-3">10 min</small>
-         
-        </div>
-      </div>
     </div>
-  </div>
 
- 
-  <div class="col">
-    <div class="card h-100">
-      <div class="position-relative">
-        <img src="../img/post-2.jpg" class="card-img-top" alt="post-2">
-        <div class="post-meta">
-          <span class="post-category">Web Design</span>
-        </div>
+    <div class="mb-5 d-flex align-items-start">
+      <div class="icon-ser me-3">
+        <i class="fas fa-paint-brush p-3 rounded bg-white fs-1"></i>
       </div>
-      <div class="card-body">
-        <h5 class="card-title text-start">See more ideas about Travel</h5>
-        <p class="card-text lead fs-6 text-start span-about">
-         Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.
+      <div>
+        <h3 class="h5 fw-bold mb-2">App Design & Develop</h3>
+        <p class="text-muted mb-0 pt-2">
+          Lisque persius interesset his et, in quot quidam persequeris vim,
+          ad mea essent possim iriure.
         </p>
       </div>
-      <div class="card-footer d-flex justify-content-between align-items-center">
-        <div class="d-flex align-items-center">
-          <img src="../img/testimonial-2.jpg" class="img-fluid rounded-circle me-2 iim" alt="woman">
-          <small class="text-body-secondary">Morgan Freeman</small>
-        </div>
-        <div class="d-flex align-items-center">
-          <i class="bi bi-clock me-1 text-primary"></i>
-          <small class="text-body-secondary me-3">10 min</small>
-        
-        
-        </div>
+    </div>
+
+    <div class="mb-5 d-flex align-items-start">
+      <div class="icon-ser me-3">
+        <i class="fas fa-bullhorn p-3 rounded bg-white fs-1"></i>
+      </div>
+      <div>
+        <h3 class="h5 fw-bold mb-2">SEO Marketing</h3>
+        <p class="text-muted mb-0 pt-2">
+          Lisque persius interesset his et, in quot quidam persequeris vim,
+          ad mea essent possim iriure.
+        </p>
       </div>
     </div>
-  </div>
 
- 
-  <div class="col">
-    <div class="card h-100">
-      <div class="position-relative">
-        <img src="../img/post-3.jpg" class="card-img-top" alt="post-3">
-        <div class="post-meta">
-          <span class="post-category">WEB DESIGN</span>
-        </div>
-      </div>
-      <div class="card-body">
-        <h5 class="card-title text-start">See more ideas about Travel</h5>
-        <p class="card-text lead fs-6 text-start span-about">
-         Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.
-      </div>
-      <div class="card-footer d-flex justify-content-between align-items-center">
-        <div class="d-flex align-items-center">
-          <img src="../img/testimonial-2.jpg" class="img-fluid rounded-circle me-2 iim" alt="chef">
-          <small class="text-body-secondary">Morgan Freeman</small>
-        </div>
-        <div class="d-flex align-items-center">
-          <i class="bi bi-clock me-1 text-primary"></i>
-          <small class="text-body-secondary me-3">10 min</small>
-     
-        </div>
-      </div>
-    </div>
   </div>
-
 </div>
 
 
-   </section>
-   <!-- end blog -->
+    </div>
+  </section>
+  <!-- end services -->
 
-  <!-- last section -->
-<section class="contact  my-5" id="CONTACT">
-  <div class="overlay">
-    <div class="container">
-    <div class="row">
-      <div class="col-sm-12">
-        <div class="box p-4">
-          <div class="row">
-            
-            <!-- الفورم -->
-            <div class="col-md-4 col-lg-6">
-              <h3 class="py-4 line-style fs-2">Send Message Us</h3>
-              <form>
-                <div class="mb-3">
-                  <input type="text" class="form-control" placeholder="Your Name">
-                </div>
-                <div class="mb-3">
-                  <input type="email" class="form-control" placeholder="Your Email">
-                </div>
-                <div class="mb-3">
-                  <input type="text" class="form-control" placeholder="Your Subject">
-                </div>
-                <div class="mb-3">
-                  <textarea class="form-control message-box" rows="4" placeholder="Your Message"></textarea>
-                </div>
-                <div class="text-center">
-                  <button type="submit" class="btn btn-contact">Send Message</button>
-                </div>
-              </form>
-            </div>
 
-            <!-- معلومات التواصل -->
-            <div class="col-md-4 col-lg-6">
-              <h3 class="py-4 line-style fs-2">Get in Touch</h3>
-              <p class="lead">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis dolorum dolorem soluta quidem
-                expedita aperiam aliquid at. Totam magni ipsum suscipit amet? Autem nemo esse laboriosam ratione nobis
-                mollitia inventore?
-              </p>
-              <ul class="list-unstyled">
-                <li><i class="bi bi-geo-alt text-primary me-2 mb-2"></i> 329 WASHINGTON ST BOSTON, MA 02108</li>
-                <li><i class="bi bi-phone text-primary me-2 mb-2"></i> (617) 557-0089</li>
-                <li><i class="bi bi-envelope text-primary me-2 mb-2"></i> contact@example.com</li>
-              </ul>
-              <!-- أيقونات السوشيال -->
-            <div class="mt-3 d-flex">
-  <a href="#" class="social-icon me-2"><i class="bi bi-facebook"></i></a>
-  <a href="#" class="social-icon me-2"><i class="bi bi-instagram"></i></a>
-  <a href="#" class="social-icon me-2"><i class="bi bi-twitter"></i></a>
-  <a href="#" class="social-icon me-2"><i class="bi bi-linkedin"></i></a>
+<!-- start Resume -->
+
+<section class=" Resume py-4 ">
+  <div class="container">
+     <div class="text-center d-flex justify-content-center align-items-center position-relative">
+         <h2 class="   text-uppercase fw-600 semone-h2 ">
+   Summary
+
+      </h2>
+      <h3 class="position-absolute text-dark fw-600 align-self-center mb-0 about-h3 fs-1  ">
+Resume
+              <span class="about-line border-bottom border-3 d-block mx-auto d-inline-block p-1 line-h  "></span>
+
+
+      </div>
+
+
+ <div class="row gx-4 siz-re  ">
+  <!-- Education -->
+  <div class="col-md-6 px-3 ">
+    <h2 class="fw-600 mb-4">My Education</h2>
+    <div class="bg-white border  rounded p-4 mb-3">
+      <span class="badge bg-simone fw-400  ">2000 - 2004</span>
+      <h3 class=" pt-4 ">
+        Computer Science
+      </h3>
+      <h4 class=" ">International University</h4>
+      <p class="pt-3 ">Lisque persius interesset his et, in quot quidam persequeris vim, ad mea essent possim iriure.
+
+</p>
+    </div>
+  </div>
+  <div class="col-md-6 px-3 ">
+    <h2 class="fw-600 mb-4">My Education</h2>
+    <div class="bg-white border  rounded p-4 mb-3">
+      <span class="badge bg-simone fw-400  ">2005 - 2008</span>
+      <h3 class=" pt-4 ">
+      Bachelor Degree
+      </h3>
+      <h4 class=" ">Master Degree</h4>
+      <p class="pt-3 ">Lisque persius interesset his et, in quot quidam persequeris vim, ad mea essent possim iriure.
+
+</p>
+    </div>
+  </div>
+  <div class="col-md-6 px-3 ">
+    <h2 class="fw-600 mb-4">My Education</h2>
+    <div class="bg-white border  rounded p-4 mb-3">
+      <span class="badge bg-simone fw-400  ">2009 - 20012</span>
+      <h3 class=" pt-4 ">
+ Master Degree
+      </h3>
+      <h4 class=" ">Harvard University</h4>
+      <p class="pt-3 ">Lisque persius interesset his et, in quot quidam persequeris vim, ad mea essent possim iriure.
+
+</p>
+    </div>
+  </div>
+
+
+
+  <!--end Education -->
+
+  <!-- Experience -->
+  <div class="col-md-6 px-3 ">
+    <h2 class="fw-600 mb-4">My Education</h2>
+    <div class="bg-white border  rounded p-4 mb-3">
+      <span class="badge bg-simone fw-400  ">2012 - 2013</span>
+      <h3 class=" pt-4 ">
+       Jr. UI UX Designer
+      </h3>
+      <h4 class=" ">Themeforest</h4>
+      <p class="pt-3 ">Lisque persius interesset his et, in quot quidam persequeris vim, ad mea essent possim iriure.
+
+</p>
+    </div>
+  </div>
+  <div class="col-md-6 px-3 ">
+    <h2 class="fw-600 mb-4">My Education</h2>
+    <div class="bg-white border  rounded p-4 mb-3">
+      <span class="badge bg-simone fw-400  ">2014 - 2016</span>
+      <h3 class=" pt-4 ">
+       Jr. Product Designer
+      </h3>
+      <h4 class=" ">Dribbble</h4>
+      <p class="pt-3 ">Lisque persius interesset his et, in quot quidam persequeris vim, ad mea essent possim iriure.
+
+</p>
+    </div>
+  </div>
+  <div class="col-md-6  px-3">
+    <h2 class="fw-600 mb-4">My Education</h2>
+    <div class="bg-white border  rounded p-4 mb-3">
+      <span class="badge bg-simone fw-400  ">2017 - 2019</span>
+      <h3 class=" pt-4 ">
+    Product Designer
+      </h3>
+      <h4 class=" ">Adobe</h4>
+      <p class="pt-3 ">Lisque persius interesset his et, in quot quidam persequeris vim, ad mea essent possim iriure.
+
+</p>
+    </div>
+  </div>
+  <!--  end Experience -->
+ </div> 
+<!-- end -->
+ <h2>My Skills</h2>
+ <div class="row gx-5">
+<div class="col-md-6 mb-4">
+ 
+  <div class="position-relative" style="width: 600px;">
+    <h5 class="skill-title mb-1">Web Design</h5>
+    <div class="progress skill-progress">
+      <div class="progress-bar bg-simone" style="width: 65%;"></div>
+    </div>
+    <span class="skill-percent">65%</span>
+  </div>
+</div>
+
+<div class="col-md-6 mb-4">
+  <div class="position-relative" style="width: 600px;">
+    <h5 class="skill-title mb-1">HTML/CSS</h5>
+    <div class="progress skill-progress">
+      <div class="progress-bar bg-simone" style="width: 95%;"></div>
+    </div>
+    <span class="skill-percent">95%</span>
+  </div>
+</div>
+
+<div class="col-md-6 mb-4">
+  <div class="position-relative" style="width: 600px;">
+    <h5 class="skill-title mb-1">JavaScript</h5>
+    <div class="progress skill-progress">
+      <div class="progress-bar bg-simone" style="width: 80%;"></div>
+    </div>
+    <span class="skill-percent">80%</span>
+  </div>
 </div>
 
 
+<div class="col-md-6 mb-4">
+  <div class="position-relative" style="width: 600px;">
+    <h5 class="skill-title mb-1">React JS</h5>
+    <div class="progress skill-progress">
+      <div class="progress-bar bg-simone" style="width: 70%;"></div>
+    </div>
+    <span class="skill-percent">70%</span>
+  </div>
+</div>
+
+
+<div class="col-md-6 mb-4">
+  <div class="position-relative" style="width: 600px;">
+    <h5 class="skill-title mb-1">Angular Js</h5>
+    <div class="progress skill-progress">
+      <div class="progress-bar bg-simone" style="width: 60%;"></div>
+    </div>
+    <span class="skill-percent">60%</span>
+  </div>
+</div>
+
+
+<div class="col-md-6 mb-4">
+  <div class="position-relative" style="width: 600px;">
+    <h5 class="skill-title mb-1">Bootstrap</h5>
+    <div class="progress skill-progress">
+      <div class="progress-bar bg-simone" style="width: 99%;"></div>
+    </div>
+    <span class="skill-percent">99%</span>
+  </div>
+</div>
+
+
+</div>
+<div class="text-center my-5">
+  <a href="cv.pdf" class="btn btn-primary btn-ser btn-lg">Download CV</a>
+</div>
+
+ 
+ 
+
+
+  </div>
+</section>
+ <!--  end Resume-->
+
+
+
+<!-- start portfolio -->
+ <section class="portfolio py-5 bg-light" id="portfolio">
+  <div class="container">
+      <div class="text-center d-flex justify-content-center align-items-center position-relative">
+         <h2 class="   text-uppercase fw-600 semone-h2 ">
+ 
+PORTFOLIO
+      </h2>
+      <h3 class="position-absolute text-dark fw-600 align-self-center mb-0 about-h3 fs-1  ">
+My Work
+              <span class="about-line border-bottom border-3 d-block mx-auto d-inline-block p-1 line-h  "></span>
+
+
+      </div>
+
+
+
+     <ul class="nav nav-pills mb-3 d-flex justify-content-center align-content-center" id="pills-tab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">All</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Design</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Brand</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-photo-tab" data-bs-toggle="pill" data-bs-target="#pills-Photo" type="button" role="tab" aria-controls="pills-Photo" aria-selected="false">Photo</button>
+  </li>
+</ul>
+
+</ul>
+<div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+    <div class="row g-3">
+
+      <!-- العمود الأول -->
+      <div class="col-md-4 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-1.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+
+        <div class="img-wrapper">
+          <img src="../img/project-4.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- العمود الثاني -->
+      <div class="col-md-4 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-2.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+
+        <div class="img-wrapper">
+          <img src="../img/project-7.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- العمود الثالث -->
+      <div class="col-md-4 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-3.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+
+        <div class="img-wrapper">
+          <img src="../img/project-5.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+
+        <div class="img-wrapper">
+          <img src="../img/project-6.jpg" class="img-fluid small-img" data-bs-toggle="modal" data-bs-target="#videoModal">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
           </div>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- Design Tab -->
+  <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-2.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-5.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-7.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
+
+  <!-- Photo Tab -->
+  <div class="tab-pane fade" id="pills-Photo" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-3.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-4.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-6.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Brand Tab -->
+  <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-1.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-4.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-flex flex-column gap-3">
+        <div class="img-wrapper">
+          <img src="../img/project-6.jpg" class="img-fluid small-img">
+          <div class="overlay">
+            <h3>YouTube Video</h3>
+            <p>Category</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  </div>
+
+ </section>
+
+
+
+ <!-- start Client -->
+<section class="client py-4">
+  <div class="container">
+         <div class="text-center d-flex justify-content-center align-items-center position-relative">
+         <h2 class="   text-uppercase fw-600 semone-h2 ">
+ 
+Testimonial
+      </h2>
+      <h3 class="position-absolute text-dark fw-600 align-self-center mb-0 about-h3 fs-1  ">
+Client Speak
+              <span class="about-line border-bottom border-3 d-block mx-auto d-inline-block p-1 line-h  "></span>
+
+
+      </div>
+
+
+<div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-center gap-4">
+
+        <!-- Box 1 -->
+        <div class="carousel-box">
+          <div class="top-content">
+            <div class="circle-img">
+              <img src="../img/client-sm-1.jpg" alt="Image 1">
+            </div>
+            <div class="text-content justify-content-center align-content-center ">
+              <h5 class="pt-2">Title 1</h5>
+              <p>Description for box 1</p>
+            </div>
+          </div>
+          <div class="bottom-content">
+            <p>“Only trying it out since a few days. But up to now excellent. Seems to work flawlessly. priced simply dummy text of the printing and typesetting industry.”</p>
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="carousel-box">
+          <div class="top-content">
+            <div class="circle-img">
+              <img src="../img/client-sm-2.jpg" alt="Image 2">
+            </div>
+            <div class="text-content">
+              <h5 class="pt-2">Title 2</h5>
+              <p>Description for box 2</p>
+            </div>
+          </div>
+          <div class="bottom-content">
+            <p>“Only trying it out since a few days. But up to now excellent. Seems to work flawlessly. priced simply dummy text of the printing and typesetting industry.”</p>
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="d-flex justify-content-center gap-4">
+
+        <!-- Box 3 -->
+        <div class="carousel-box">
+          <div class="top-content">
+            <div class="circle-img">
+              <img src="../img/client-sm-3.jpg" alt="Image 3">
+            </div>
+            <div class="text-content">
+              <h5 class="p-2">Title 3</h5>
+              <p>Description for box 3</p>
+            </div>
+          </div>
+          <div class="bottom-content">
+            <p>“Only trying it out since a few days. But up to now excellent. Seems to work flawlessly. priced simply dummy text of the printing and typesetting industry.”</p>
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="carousel-box">
+          <div class="top-content">
+            <div class="circle-img">
+              <img src="../img/client-sm-4.jpg" alt="Image 4">
+            </div>
+            <div class="text-content">
+              <h5 class="pt-2">Title 4</h5>
+              <p>Description for box 4</p>
+            </div>
+          </div>
+          <div class="bottom-content">
+            <p>“Only trying it out since a few days. But up to now excellent. Seems to work flawlessly. priced simply dummy text of the printing and typesetting industry.”</p>
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+ 
+
+
+<div class="carousel-indicators d-flex justify-content-center gap-2 mt-3">
+  <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="0" class="active"></button>
+  <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="1"></button>
+</div>
+
+
+
+</div>
+
+
+
+  </div>
+
+
+
+
+
 </section>
+  <!--end Client -->
+
+
+<!-- start contact -->
+ <div class="contact py-5 bg-light">
+  <div class="container">
+      <div class="text-center d-flex justify-content-center align-items-center position-relative">
+         <h2 class="   text-uppercase fw-600 semone-h2 ">
+ 
+Contact
+
+      </h2>
+      <h3 class="position-absolute text-dark fw-600 align-self-center mb-0 about-h3 fs-1  ">
+Get in Touch
+              <span class="about-line border-bottom border-3 d-block mx-auto d-inline-block p-1 line-h  "></span>
+
+
+      </div>
+
+      <div class="row gy-5">
+        <div class="col-md-4 col-xl-3 order-1 order-md-0 text-center text-md-start">
+          <h2 class="mb-3 text-uppercase fs-5">Address</h2>
+          <p class="mb-4">
+            4th Floor, Plot No.22,
+            <br>
+145 Murphy Canyon Rd.
+<br>
+San Diego CA 2028
+          </p>
+          <p class="mb-1">
+            <span class=" me-2 email-color">
+              <i class="fas fa-phone"></i>
+            </span>
+            (060) 444 434 444
+
+
+          </p>
+          <p class="mb-1">
+            <span class="me-2 email-color ">
+              <i class="fas fa-fax"></i>
+            </span>
+            (060) 555 545 555
+          </p>
+
+          <p class="mb-4">
+            <span class="me-2 email-color"><i class="fas fa-envelope"></i></span>
+            chat@simone.com
+
+          </p>
+            <h2 class="mb-3 text-uppercase fs-5">Follow Me</h2>
+          
+              
+          
+<div class="icons-end">
+  <a href="https://dribbble.com/" target="_blank" class="icon dribbble px-2">
+    <i class="bi bi-dribbble"></i>
+    <span class="tooltip">Dribbble</span>
+  </a>
+  <a href="https://x.com/" target="_blank" class="icon twitter px-2">
+    <i class="fa-brands fa-twitter"></i>
+    <span class="tooltip">Twitter</span>
+  </a>
+  <a href="https://www.facebook.com/" target="_blank" class="icon facebook px-2">
+    <i class="fa-brands fa-facebook"></i>
+    <span class="tooltip">Facebook</span>
+  </a>
+  <a href="https://www.google.com/" target="_blank" class="icon google px-2">
+    <i class="fab fa-google"></i>
+    <span class="tooltip">Google</span>
+  </a>
+  <a href="https://github.com/" target="_blank" class="icon github px-2">
+    <i class="fab fa-github"></i>
+    <span class="tooltip">GitHub</span>
+  </a>
+</div>
+
+              
+            
+
+        </div>
+          <div class="col-md-8 col-xl-9">
+
+        <h2 class="mb-3 text-uppercase fs-5">Send Us a Note</h2>
+ <form>
+  <div class="row">
+    <div class="col-md-6 mb-3 ">
+      <input type="text" class="form-control" placeholder="Name" required>
+    </div>
+    <div class="col-md-6 mb-3">
+      <input type="email" class="form-control" placeholder="Email" required>
+    </div>
+  </div>
+  <div class="mb-3">
+    <textarea class="form-control" rows="6" placeholder="Tell us more about your needs........" required></textarea>
+  </div>
+  <div class="text-center cont">
+    <button type="submit" class="btn btn-success px-5 py-2 rounded-pill fw-bold">Send Message</button>
+  </div>
+</form>
+
+      </div>
+    </div>
+        
+      </div>
+  </div>
+ </div>
+ <!-- end contact -->
 
 
 
 
 
-     
 
-    <!-- bootstrap -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="../js/bootstrap.bundle.min.js"></script>
 
-</body>
-</html>
+
+
+
+      <!-- bootstrap -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+
+<script src="../main.js/main.js"></script>
+
+
+  </body>
+  </html>
